@@ -1,0 +1,7 @@
+check,result,status
+Components add up to the change in debt,max gap 2.2e-16 pp,PASS
+Interest (WEO balances) vs Public Finances database,max difference 0.02 pp over 2012-2024,PASS
+Interest vs World Bank central government interest,"median difference 0.00 pp, max 0.31 pp (2018)",PASS
+IMF GDP (USD x rate) vs World Bank GDP in cedi,"within 0.5% from 2013; 35% apart in 2012 (World Bank series not rebased before 2013, so IMF GDP is used)",PASS
+WEO Oct 2026 debt vs Public Finances database debt,WEO higher by up to 7.7 pp (2021); identical to 2018,FLAG
+Foreign-currency share of debt in a plausible range,39% to 55%,PASS
