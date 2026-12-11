@@ -82,4 +82,5 @@ Outputs: `outputs/debt_decomposition.csv` (by year), `outputs/debt_by_phase.csv`
 - Use end-year exchange rates and the actual currency mix of debt from the Ministry of Finance's debt reports.
 - Split the residual using the Ministry's debt bulletins (bail-outs, arrears, restructuring).
 
-*Josiah Kwaku Eyram Dzeble. I designed the questions and checked the results; I used an AI coding assistant to help write the code.*
+---
+Author: Josiah Dzeble. Built with Python (pandas, matplotlib), with help from an AI coding assistant; all results were checked against the IMF and World Bank sources.
