@@ -83,4 +83,4 @@ Outputs: `outputs/debt_decomposition.csv` (by year), `outputs/debt_by_phase.csv`
 - Split the residual using the Ministry's debt bulletins (bail-outs, arrears, restructuring).
 
 ---
-Author: Josiah Dzeble. Built with Python (pandas, matplotlib), with help from an AI coding assistant; all results were checked against the IMF and World Bank sources.
+Author: Josiah Dzeble. Built with Python (pandas, matplotlib); all results were checked against the IMF and World Bank sources.
